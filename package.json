@@ -1,0 +1,16 @@
+{
+  "name": "laborithm-plateforme-v4-1-lecture-fixe",
+  "private": true,
+  "version": "4.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/algorithms.test.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
