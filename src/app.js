@@ -539,7 +539,6 @@ function progressView() {
       <div class="section-heading">
         <span class="eyebrow">${ui().nav.progress}</span>
         <h1>${ui().progress.title}</h1>
-        <p>${ui().progress.description}</p>
       </div>
       <article class="overall-progress">
         <div><span>${ui().progress.overall}</span><strong>${overall}%</strong></div>
