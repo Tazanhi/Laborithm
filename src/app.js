@@ -406,7 +406,7 @@ function codeView() {
       </div>
       <aside class="explanation-panel">
         <h2>${ui().explainedCode}</h2>
-        <p>${ui().codeLead}</p>
+        
         ${moduleText().cards.slice(0, 4).map(([title, body], index) => `<div class="explanation-step"><span>${index + 1}</span><div><h3>${title}</h3><p>${body}</p></div></div>`).join("")}
       </aside>
     </div>
